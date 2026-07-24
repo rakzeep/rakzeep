@@ -2,7 +2,7 @@
 
 # Hi! I'm Rakshika 👋
 
-### Student • Aspiring Computer Engineer • MUN Director • Lifelong Learner
+### Student • Aspiring Fintech • MUN Director 
 
 *"Equal parts logic, leadership, and curiosity."*
 
