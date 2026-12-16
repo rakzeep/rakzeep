@@ -49,7 +49,7 @@ Always learning something new—whether it's tech, finance, or debating strategi
 
 ### Let's Connect
 
-LinkedIn: www.linkedin.com/in/rakshika-anbalagan-33b265344
+LinkedIn: www.linkedin.com/in/rakshikaa/
 
 *"Building, leading, and learning—one project at a time."*
 
